@@ -1,1 +1,3 @@
-write code for user exist or not 
+write code for user exist or not
+echo"enter the name for user "
+read name  
